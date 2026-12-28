@@ -9,8 +9,11 @@ Forgatható, magyar nyelvű 3D anatómia sporttudományi tanulmányokhoz. Csonto
 - **Kikapcsolható minden**, amit nem akarsz látni: egész rendszer, csoport vagy egyetlen izom.
 - **Kattintásra megmutatja, minek a része**, például: Izmok › A felső végtag izmai › Vállizmok › Rotátorköpeny. Mellette ott az eredés, a tapadás és a működés.
 - **Kapcsolódások**: csak a kijelölt izom és a csontjai látszanak. Piros csontról ered, kék csontra tapad, a lila mindkettő. Csontnál a róla eredő és a rá tapadó izmokat mutatja.
+- **Részei a csonton**: a kijelölt csont megnevezett részei (tövis, vállcsúcs, gumó, könyökdudor…) kivezetett feliratokkal, forgatható módon. Egy részre kattintva a csont odafordul.
 - **Izomrétegek**: a felületes izmok lehámozhatók.
 - Keresés magyar és latin névre, csak a kötelező izmok, csak az egyik testfél, színezés csoport szerint.
+
+![A lapocka részei](docs/reszek.jpg)
 
 ## Használat
 
@@ -30,6 +33,7 @@ Macen elég az `inditas.command` fájlra duplán kattintani.
 
 - A modell a Z-Anatomy atlasz egyszerűsített változata. Minden csont, izomfej és szalag külön darab.
 - A „Kapcsolódások” az **egész csontot** színezi, nem a pontos tapadási helyet. Azt a leírás adja meg.
+- A csontrészek jelölői a Z-Anatomy címkepontjai a csont felszínére igazítva; néhányat a csont alakja alapján pontosítottunk.
 - Az izmok halvány, inas végeit a program az izom alakjából becsüli, ez csak szemléltetés.
 - A leírások az anatómia előadások alapján készültek; az izmok és csontok kapcsolatlistája részben általános anatómiai kiegészítés.
 - Tanulási segédlet, orvosi célra nem használható.
@@ -39,6 +43,7 @@ Macen elég az `inditas.command` fájlra duplán kattintani.
 | Fájl | Mi ez? |
 |---|---|
 | `epit.py` | a csoportosítás és a magyar nevek; ebből lesz az `adat.json` |
+| `pontok.json` | a csontrészek helye; az `eszkozok/pontok.py` készíti |
 | `leirasok.json` | eredés, tapadás, működés, csont- és ízülettábla |
 | `app.js`, `index.html`, `stilus.css` | a felület |
 | `eszkozok/egyfajl.py` | elkészíti a `dist/anatomia-3d.html` fájlt |

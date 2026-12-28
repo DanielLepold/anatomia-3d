@@ -273,6 +273,8 @@ for n in nevek['kas']:
     a=re.sub(r'\.[lr]$','',n).strip()
     if ('kas',n) not in hasznalt and not any(fnmatchcase(a.lower(),p.lower()) for p in KI): mar.setdefault(a,[]).append([n,''])
 for i,(a,d) in enumerate(sorted(mar.items())): elem.append(dict(id=f'x{i}',nev=a,lat='',g='egy-izom',r='kas',da=d,sor=[],alap=0,nincs=1,reteg=2)); hasznalt|={('kas',n) for n,_ in d}
+# a csontok megnevezett részei: eszkozok/pontok.py
+for k,v in json.load(open(f'{D}/pontok.json',encoding='utf8')).items(): next(x for x in elem if x['id']==k)['pont']=v
 # ellenőrzés
 idk={x['id'] for x in elem}; gk={x['id'] for x in csop}
 for x in elem:
