@@ -1,0 +1,1974 @@
+{
+ "izmok": {
+  "Csuklyásizom": {
+   "kot": true,
+   "lat": "M. trapezius",
+   "sor": [
+    [
+     "Eredés",
+     "az összes nyaki és háti csigolya tövisnyúlványa (C1–Th12)"
+    ],
+    [
+     "Tapadás",
+     "kulcscsont vállcsúcsi vége, vállcsúcs (<em>acromion</em>), lapockatövis (<em>spina scapulae</em>)"
+    ],
+    [
+     "Működés",
+     "közelíti a lapockákat, emeli a vállövet, a kart vízszintes fölé segíti; a fejet hátra- és oldalra hajlítja"
+    ],
+    [
+     "Példa",
+     "vállvonogatás, fej fölé nyomás, evezésnél a lapockazárás"
+    ]
+   ],
+   "dia": "4/11–14",
+   "fej": 5
+  },
+  "Széles hátizom": {
+   "kot": true,
+   "lat": "M. latissimus dorsi",
+   "sor": [
+    [
+     "Eredés",
+     "a 8–12. háti csigolya tövisnyúlványa, háti-ágyéki pólya, bordák, csípőcsont, lapocka"
+    ],
+    [
+     "Tapadás",
+     "karcsont, kis gumói csonttaraj (<em>crista tuberculi minoris</em>)"
+    ],
+    [
+     "Működés",
+     "vállízületben retroflexió, addukció, berotáció"
+    ],
+    [
+     "Példa",
+     "húzódzkodás, úszásnál a víz alatti húzás, evezés, a „farzsebbe nyúló” mozdulat, székből kiemelkedés"
+    ]
+   ],
+   "dia": "4/15–17",
+   "fej": 5
+  },
+  "Kis rombuszizom": {
+   "kot": true,
+   "lat": "M. rhomboideus minor",
+   "sor": [
+    [
+     "Eredés",
+     "a 6–7. nyakcsigolya tövisnyúlványa"
+    ],
+    [
+     "Tapadás",
+     "a lapocka belső széle"
+    ],
+    [
+     "Működés",
+     "hátrahúzza (retrakció) és emeli a lapockát"
+    ],
+    [
+     "Példa",
+     "„katonás tartás”, evezőmozdulat vége"
+    ]
+   ],
+   "dia": "4/18, 4/20",
+   "fej": 5
+  },
+  "Nagy rombuszizom": {
+   "kot": true,
+   "lat": "M. rhomboideus major",
+   "sor": [
+    [
+     "Eredés",
+     "az 1–4. háti csigolya tövisnyúlványa"
+    ],
+    [
+     "Tapadás",
+     "a lapocka belső széle (<em>margo medialis</em>)"
+    ],
+    [
+     "Működés",
+     "hátrahúzza (retrakció) és emeli a lapockát"
+    ],
+    [
+     "Példa",
+     "íjászat: a húr megfeszítése"
+    ]
+   ],
+   "dia": "4/19–20",
+   "fej": 5
+  },
+  "Lapockaemelő izom": {
+   "kot": true,
+   "lat": "M. levator scapulae",
+   "sor": [
+    [
+     "Eredés",
+     "az 1–4. nyakcsigolya <strong>haránt</strong>nyúlványa"
+    ],
+    [
+     "Tapadás",
+     "a lapocka felső szöglete (<em>angulus superior</em>)"
+    ],
+    [
+     "Működés",
+     "emeli a lapockát (eleváció)"
+    ],
+    [
+     "Példa",
+     "a telefon vállhoz szorítása; stressztől és monitor előtt gyakran feszes"
+    ]
+   ],
+   "dia": "4/21",
+   "fej": 5
+  },
+  "Nagy mellizom": {
+   "kot": true,
+   "lat": "M. pectoralis major",
+   "sor": [
+    [
+     "Eredés",
+     "három rész: kulcscsont; szegycsont és 2–6. borda; az egyenes hasizom hüvelye"
+    ],
+    [
+     "Tapadás",
+     "karcsont, nagy gumói csonttaraj (<em>crista tuberculi majoris</em>)"
+    ],
+    [
+     "Működés",
+     "vállízületben addukció, a kar lehúzása (retroflexió); berotáció; belégzési segédizom"
+    ],
+    [
+     "Példa",
+     "fekvenyomás, fekvőtámasz, dobás, ölelés"
+    ]
+   ],
+   "dia": "4/29–32, 5/20",
+   "fej": 5
+  },
+  "Kis mellizom": {
+   "kot": true,
+   "lat": "M. pectoralis minor",
+   "sor": [
+    [
+     "Eredés",
+     "3–5. borda"
+    ],
+    [
+     "Tapadás",
+     "a lapocka hollócsőrnyúlványa (<em>processus coracoideus</em>)"
+    ],
+    [
+     "Működés",
+     "előrecsúsztatja a vállövet (protrakció); belégzési segédizom"
+    ],
+    [
+     "Példa",
+     "ütés vége bokszban; sok üléstől megrövidülhet, és görbe hátat, előreeső vállat okoz"
+    ]
+   ],
+   "dia": "4/33",
+   "fej": 5
+  },
+  "Elülső fűrészizom": {
+   "kot": true,
+   "lat": "M. serratus anterior",
+   "sor": [
+    [
+     "Eredés",
+     "1–9. borda külső felszíne"
+    ],
+    [
+     "Tapadás",
+     "a lapocka belső széle és alsó szöglete"
+    ],
+    [
+     "Működés",
+     "a kart <strong>90 fok fölé</strong> segíti abdukcióban; légzési segédizom"
+    ],
+    [
+     "Példa",
+     "„fésülködő izom”; bokszolóknál jól látszik a bordákon"
+    ]
+   ],
+   "dia": "4/34–35",
+   "fej": 5
+  },
+  "Egyenes hasizom": {
+   "kot": true,
+   "lat": "M. rectus abdominis",
+   "sor": [
+    [
+     "Eredés",
+     "5–7. borda"
+    ],
+    [
+     "Tapadás",
+     "a szeméremcsont felső szára"
+    ],
+    [
+     "Működés",
+     "előrehajlítja a gerincet, tartja a hasűri nyomást"
+    ],
+    [
+     "Példa",
+     "hasprés, rúgásnál a törzs behajlítása; a „kockákat” a négy inas közbeiktatás adja"
+    ]
+   ],
+   "dia": "4/55",
+   "fej": 5
+  },
+  "Külső ferde hasizom": {
+   "kot": false,
+   "lat": "M. obliquus externus abdominis",
+   "sor": [
+    [
+     "Eredés",
+     "5–12. borda külső felszíne"
+    ],
+    [
+     "Tapadás",
+     "csípőcsont, fehér vonal (<em>linea alba</em>)"
+    ],
+    [
+     "Működés",
+     "hasűri nyomás; előrehajlítás, oldalra forgatás; rostjai <strong>V</strong> alakban futnak"
+    ],
+    [
+     "Példa",
+     "gerelyhajítás, ütések törzsfordítása"
+    ]
+   ],
+   "dia": "4/52",
+   "fej": 5
+  },
+  "Belső ferde hasizom": {
+   "kot": false,
+   "lat": "M. obliquus internus abdominis",
+   "sor": [
+    [
+     "Eredés",
+     "háti-ágyéki pólya, csípőcsont"
+    ],
+    [
+     "Tapadás",
+     "10–12. borda, fehér vonal"
+    ],
+    [
+     "Működés",
+     "ugyanaz, mint a külső; rostjai arra merőlegesek, <strong>fordított V</strong>"
+    ],
+    [
+     "Példa",
+     "a külső ferdével keresztben dolgozik együtt fordulásnál"
+    ]
+   ],
+   "dia": "4/53",
+   "fej": 5
+  },
+  "Haránt hasizom": {
+   "kot": false,
+   "lat": "M. transversus abdominis",
+   "sor": [
+    [
+     "Eredés",
+     "7–12. bordaporc, háti-ágyéki pólya, csípőcsont"
+    ],
+    [
+     "Tapadás",
+     "fehér vonal"
+    ],
+    [
+     "Működés",
+     "hasűri nyomás; a legmélyebb réteg"
+    ],
+    [
+     "Példa",
+     "belső öv: emelés előtti „hasmegfeszítés”"
+    ]
+   ],
+   "dia": "4/54",
+   "fej": 5
+  },
+  "Négyszögű ágyékizom": {
+   "kot": false,
+   "lat": "M. quadratus lumborum",
+   "sor": [
+    [
+     "Eredés",
+     "csípőcsont"
+    ],
+    [
+     "Tapadás",
+     "12. borda, 1–4. ágyéki csigolya"
+    ],
+    [
+     "Működés",
+     "oldalra hajlítja a gerincet (<em>flexio lateralis</em>)"
+    ],
+    [
+     "Példa",
+     "oldalplank, egykezes bőröndcipelés"
+    ]
+   ],
+   "dia": "4/48, 7/3",
+   "fej": 5
+  },
+  "Lapocka alatti izom": {
+   "kot": true,
+   "lat": "M. subscapularis",
+   "sor": [
+    [
+     "Eredés",
+     "a lapocka alatti árok (<em>fossa subscapularis</em>)"
+    ],
+    [
+     "Tapadás",
+     "karcsont <strong>kis</strong> gumó (<em>tuberculum minus</em>)"
+    ],
+    [
+     "Működés",
+     "berotáció, addukció"
+    ],
+    [
+     "Példa",
+     "szkander, dobás gyorsító szakasza"
+    ]
+   ],
+   "dia": "5/9",
+   "fej": 6
+  },
+  "Tövis feletti izom": {
+   "kot": true,
+   "lat": "M. supraspinatus",
+   "sor": [
+    [
+     "Eredés",
+     "a tövis feletti árok (<em>fossa supraspinata</em>)"
+    ],
+    [
+     "Tapadás",
+     "karcsont <strong>nagy</strong> gumó (<em>tuberculum majus</em>)"
+    ],
+    [
+     "Működés",
+     "abdukció, kirotáció"
+    ],
+    [
+     "Példa",
+     "az oldalemelés <strong>első 15 foka</strong>; az ina gyakran sérül úszóknál, dobóknál"
+    ]
+   ],
+   "dia": "5/10",
+   "fej": 6
+  },
+  "Tövis alatti izom": {
+   "kot": true,
+   "lat": "M. infraspinatus",
+   "sor": [
+    [
+     "Eredés",
+     "a tövis alatti árok (<em>fossa infraspinata</em>)"
+    ],
+    [
+     "Tapadás",
+     "karcsont <strong>nagy</strong> gumó"
+    ],
+    [
+     "Működés",
+     "kirotáció, addukció"
+    ],
+    [
+     "Példa",
+     "a dobókar fékezése, gumiszalagos kifelé forgatás"
+    ]
+   ],
+   "dia": "5/12",
+   "fej": 6
+  },
+  "Kis görgetegizom": {
+   "kot": true,
+   "lat": "M. teres minor",
+   "sor": [
+    [
+     "Eredés",
+     "a lapocka külső széle (<em>margo lateralis</em>)"
+    ],
+    [
+     "Tapadás",
+     "karcsont <strong>nagy</strong> gumó"
+    ],
+    [
+     "Működés",
+     "kirotáció, addukció"
+    ],
+    [
+     "Példa",
+     "fonák ütés teniszben"
+    ]
+   ],
+   "dia": "5/13",
+   "fej": 6
+  },
+  "Nagy görgetegizom": {
+   "kot": true,
+   "lat": "M. teres major",
+   "sor": [
+    [
+     "Eredés",
+     "a lapocka alsó szöglete (<em>angulus inferior</em>)"
+    ],
+    [
+     "Tapadás",
+     "karcsont, kis gumói csonttaraj"
+    ],
+    [
+     "Működés",
+     "berotáció, addukció, retroflexió"
+    ],
+    [
+     "Példa",
+     "húzódzkodás: a széles hátizom „kis segítője”"
+    ]
+   ],
+   "dia": "5/14",
+   "fej": 6
+  },
+  "Deltaizom": {
+   "kot": true,
+   "lat": "M. deltoideus",
+   "sor": [
+    [
+     "Eredés",
+     "három rész: kulcscsont (elülső), vállcsúcs (középső), lapockatövis (hátulsó)"
+    ],
+    [
+     "Tapadás",
+     "karcsont, a deltaizom érdessége (<em>tuberositas deltoidea</em>)"
+    ],
+    [
+     "Működés",
+     "együtt: abdukció; elülső rész: anteflexió és berotáció; hátulsó rész: retroflexió és kirotáció"
+    ],
+    [
+     "Példa",
+     "oldalemelés, vállból nyomás, evezés hátsó vállra"
+    ]
+   ],
+   "dia": "5/15–17",
+   "fej": 6
+  },
+  "Kétfejű karizom": {
+   "kot": true,
+   "lat": "M. biceps brachii",
+   "sor": [
+    [
+     "Eredés",
+     "hosszú fej: vállízületi árok feletti gumó (<em>tuberculum supraglenoidale</em>); rövid fej: hollócsőrnyúlvány"
+    ],
+    [
+     "Tapadás",
+     "orsócsont érdessége (<em>tuberositas radii</em>)"
+    ],
+    [
+     "Működés",
+     "könyökben flexió és <strong>szupináció</strong>; vállban anteflexió, a hosszú fej abdukál, a rövid addukál"
+    ],
+    [
+     "Példa",
+     "bicepszhajlítás felfelé forduló tenyérrel, dugóhúzó, sziklamászás"
+    ]
+   ],
+   "dia": "5/30, 5/33",
+   "fej": 6
+  },
+  "Karizom": {
+   "kot": true,
+   "lat": "M. brachialis",
+   "sor": [
+    [
+     "Eredés",
+     "karcsont teste"
+    ],
+    [
+     "Tapadás",
+     "singcsont érdessége (<em>tuberositas ulnae</em>)"
+    ],
+    [
+     "Működés",
+     "könyökben flexió, a <strong>legerősebb könyökhajlító</strong>"
+    ],
+    [
+     "Példa",
+     "kalapácsfogásos hajlítás"
+    ]
+   ],
+   "dia": "5/31",
+   "fej": 6
+  },
+  "Hollócsőrkarizom": {
+   "kot": true,
+   "lat": "M. coracobrachialis",
+   "sor": [
+    [
+     "Eredés",
+     "hollócsőrnyúlvány (<em>processus coracoideus</em>)"
+    ],
+    [
+     "Tapadás",
+     "karcsont felső harmada, belül"
+    ],
+    [
+     "Működés",
+     "vállban anteflexió, addukció"
+    ],
+    [
+     "Példa",
+     "tárogatás, tornában a gyűrűs támasz"
+    ]
+   ],
+   "dia": "5/32",
+   "fej": 6
+  },
+  "Háromfejű karizom": {
+   "kot": true,
+   "lat": "M. triceps brachii",
+   "sor": [
+    [
+     "Eredés",
+     "hosszú fej: vállízületi árok alatti gumó (<em>tuberculum infraglenoidale</em>); belső és külső fej: karcsont hátsó felszíne"
+    ],
+    [
+     "Tapadás",
+     "singcsont könyökkampó (<em>olecranon</em>)"
+    ],
+    [
+     "Működés",
+     "könyökben extenzió; a hosszú fej vállban addukció, retroflexió"
+    ],
+    [
+     "Példa",
+     "fekvőtámasz, fejfölötti ütés, súlylökés"
+    ]
+   ],
+   "dia": "5/35–36",
+   "fej": 6
+  },
+  "Kampóizom": {
+   "kot": false,
+   "lat": "M. anconeus",
+   "sor": [
+    [
+     "Eredés",
+     "karcsont külső könyökdudor (<em>epicondylus lateralis</em>)"
+    ],
+    [
+     "Tapadás",
+     "singcsont könyökkampó"
+    ],
+    [
+     "Működés",
+     "könyökben extenzió"
+    ],
+    [
+     "Példa",
+     "a tricepsz segítője"
+    ]
+   ],
+   "dia": "5/36",
+   "fej": 6
+  },
+  "Csípőhorpasz izom": {
+   "kot": true,
+   "lat": "M. iliopsoas",
+   "sor": [
+    [
+     "Eredés",
+     "két rész: <strong>nagy horpaszizom</strong> (<em>m. psoas major</em>): Th12, L1–4 csigolyatest; <strong>csípőizom</strong> (<em>m. iliacus</em>): csípőárok (<em>fossa iliaca</em>)"
+    ],
+    [
+     "Tapadás",
+     "közösen a combcsont kistomporán (<em>trochanter minor</em>)"
+    ],
+    [
+     "Működés",
+     "csípőízületben flexió, kirotáció; a csípő <strong>legerősebb hajlítója</strong>"
+    ],
+    [
+     "Példa",
+     "térdemelés sprintnél, labdarúgás; sok üléstől megrövidül, és előrebillenti a medencét"
+    ]
+   ],
+   "dia": "6/4–7",
+   "fej": 7
+  },
+  "Nagy farizom": {
+   "kot": true,
+   "lat": "M. gluteus maximus",
+   "sor": [
+    [
+     "Eredés",
+     "csípőcsont külső felszíne, keresztcsont, háti-ágyéki bőnye"
+    ],
+    [
+     "Tapadás",
+     "combcsont (<em>tuberositas glutea</em>) és combpólya (<em>tractus iliotibialis</em>)"
+    ],
+    [
+     "Működés",
+     "csípőízületben extenzió (a <strong>legerősebb feszítő</strong>), kirotáció, ab- és addukció"
+    ],
+    [
+     "Példa",
+     "felállás guggolásból, lépcsőzés, sprintrajt, egyenes testtartás"
+    ]
+   ],
+   "dia": "6/12–13",
+   "fej": 7
+  },
+  "Középső farizom": {
+   "kot": true,
+   "lat": "M. gluteus medius",
+   "sor": [
+    [
+     "Eredés",
+     "csípőcsont külső felszíne"
+    ],
+    [
+     "Tapadás",
+     "combcsont nagytompora (<em>trochanter major</em>)"
+    ],
+    [
+     "Működés",
+     "<strong>abdukció</strong>; elülső része befelé, hátulsó része kifelé forgat"
+    ],
+    [
+     "Példa",
+     "egy lábon állás, futásnál a medence vízszintesen tartása"
+    ]
+   ],
+   "dia": "6/14–16",
+   "fej": 7
+  },
+  "Kis farizom": {
+   "kot": true,
+   "lat": "M. gluteus minimus",
+   "sor": [
+    [
+     "Eredés",
+     "csípőcsont külső felszíne, a középső alatt"
+    ],
+    [
+     "Tapadás",
+     "nagytompor"
+    ],
+    [
+     "Működés",
+     "abdukció, berotáció"
+    ],
+    [
+     "Példa",
+     "ugyanaz, mint a középsőé"
+    ]
+   ],
+   "dia": "6/17",
+   "fej": 7
+  },
+  "Combpólyafeszítő izom": {
+   "kot": false,
+   "lat": "M. tensor fasciae latae",
+   "sor": [
+    [
+     "Eredés",
+     "elülső felső csípőtövis (<em>spina iliaca anterior superior</em>)"
+    ],
+    [
+     "Tapadás",
+     "combpólya, a sípcsont külső bütykéhez"
+    ],
+    [
+     "Működés",
+     "csípőben flexió (abdukció, berotáció is); térdben extenzió"
+    ],
+    [
+     "Példa",
+     "„sprinterizom”; futóknál a térd külső oldalán fájó, feszes combpólya"
+    ]
+   ],
+   "dia": "6/18, 6/27",
+   "fej": 7
+  },
+  "Szabóizom": {
+   "kot": true,
+   "lat": "M. sartorius",
+   "sor": [
+    [
+     "Eredés",
+     "elülső <strong>felső</strong> csípőtövis (<em>spina iliaca anterior superior</em>)"
+    ],
+    [
+     "Tapadás",
+     "„lúdláb” (<em>pes anserinus</em>), sípcsonti érdesség belül"
+    ],
+    [
+     "Működés",
+     "csípőben flexió, térdben flexió és berotáció"
+    ],
+    [
+     "Példa",
+     "törökülés; oldallal végzett labdaátvétel"
+    ]
+   ],
+   "dia": "6/26",
+   "fej": 7
+  },
+  "Négyfejű combizom": {
+   "kot": true,
+   "lat": "M. quadriceps femoris",
+   "sor": [
+    [
+     "Eredés",
+     "egyenes combizom: elülső <strong>alsó</strong> csípőtövis; a három vaskosizom: combcsont"
+    ],
+    [
+     "Tapadás",
+     "a térdkalácson és a térdkalácsszalagon át a sípcsonti érdesség (<em>tuberositas tibiae</em>)"
+    ],
+    [
+     "Működés",
+     "mind a négy fej: térdben extenzió; az egyenes combizom csípőben <strong>hajlít</strong> is"
+    ],
+    [
+     "Példa",
+     "rúgás, felugrás, guggolás, lejtőn fékezés"
+    ]
+   ],
+   "dia": "6/22–25",
+   "fej": 7
+  },
+  "Féliginas izom": {
+   "kot": true,
+   "lat": "M. semitendinosus",
+   "sor": [
+    [
+     "Eredés",
+     "ülőgumó (<em>tuber ischiadicum</em>)"
+    ],
+    [
+     "Tapadás",
+     "„lúdláb” (<em>pes anserinus</em>)"
+    ],
+    [
+     "Működés",
+     "térdben flexió és berotáció; csípőben extenzió"
+    ],
+    [
+     "Példa",
+     "sprint: a láb hátrahúzása"
+    ]
+   ],
+   "dia": "6/29–34",
+   "fej": 7
+  },
+  "Félighártyás izom": {
+   "kot": true,
+   "lat": "M. semimembranosus",
+   "sor": [
+    [
+     "Eredés",
+     "ülőgumó"
+    ],
+    [
+     "Tapadás",
+     "sípcsont <strong>belső</strong> bütyke (<em>condylus medialis tibiae</em>)"
+    ],
+    [
+     "Működés",
+     "térdben flexió és berotáció; csípőben extenzió"
+    ],
+    [
+     "Példa",
+     "felhúzás (deadlift)"
+    ]
+   ],
+   "dia": "6/31",
+   "fej": 7
+  },
+  "Kétfejű combizom": {
+   "kot": true,
+   "lat": "M. biceps femoris",
+   "sor": [
+    [
+     "Eredés",
+     "hosszú fej: ülőgumó; rövid fej: combcsont teste"
+    ],
+    [
+     "Tapadás",
+     "<strong>szárkapocscsont</strong> feje (<em>caput fibulae</em>)"
+    ],
+    [
+     "Működés",
+     "térdben flexió és <strong>kirotáció</strong>; csípőben extenzió"
+    ],
+    [
+     "Példa",
+     "nordic hamstring gyakorlat; sprintnél ez húzódik meg a leggyakrabban"
+    ]
+   ],
+   "dia": "6/30, 6/32",
+   "fej": 7
+  },
+  "Fésűsizom": {
+   "kot": true,
+   "lat": "M. pectineus",
+   "sor": [
+    [
+     "Eredés",
+     "szeméremcsont (<em>pecten ossis pubis</em>)"
+    ],
+    [
+     "Tapadás",
+     "combcsont fésűvonala (<em>linea pectinea</em>)"
+    ],
+    [
+     "Működés",
+     "addukció, flexió, kirotáció; inkább hajlító"
+    ],
+    [
+     "Példa",
+     "belsővel passzolás"
+    ]
+   ],
+   "dia": "6/41",
+   "fej": 7
+  },
+  "Rövid combközelítő izom": {
+   "kot": true,
+   "lat": "M. adductor brevis",
+   "sor": [
+    [
+     "Eredés",
+     "szeméremcsont alsó szára"
+    ],
+    [
+     "Tapadás",
+     "<em>linea aspera</em> felső harmada"
+    ],
+    [
+     "Működés",
+     "addukció, flexió, kirotáció"
+    ],
+    [
+     "Példa",
+     "lovaglás, korcsolya"
+    ]
+   ],
+   "dia": "6/42",
+   "fej": 7
+  },
+  "Hosszú combközelítő izom": {
+   "kot": true,
+   "lat": "M. adductor longus",
+   "sor": [
+    [
+     "Eredés",
+     "szeméremcsont, a felső és alsó ág találkozása"
+    ],
+    [
+     "Tapadás",
+     "<em>linea aspera</em> középső harmada"
+    ],
+    [
+     "Működés",
+     "addukció, flexió, kirotáció"
+    ],
+    [
+     "Példa",
+     "a „lágyékhúzódás” leggyakoribb helye"
+    ]
+   ],
+   "dia": "6/43",
+   "fej": 7
+  },
+  "Nagy combközelítő izom": {
+   "kot": true,
+   "lat": "M. adductor magnus",
+   "sor": [
+    [
+     "Eredés",
+     "szeméremcsont és ülőcsont alsó szára, ülőgumó"
+    ],
+    [
+     "Tapadás",
+     "<em>linea aspera</em> teljes hosszában"
+    ],
+    [
+     "Működés",
+     "a <strong>legerősebb</strong> adduktor; kirotáció"
+    ],
+    [
+     "Példa",
+     "terpeszguggolás"
+    ]
+   ],
+   "dia": "6/44",
+   "fej": 7
+  },
+  "Karcsúizom": {
+   "kot": true,
+   "lat": "M. gracilis",
+   "sor": [
+    [
+     "Eredés",
+     "szeméremcsont alsó szára, a symphysis alatt"
+    ],
+    [
+     "Tapadás",
+     "„lúdláb” (<em>pes anserinus</em>)"
+    ],
+    [
+     "Működés",
+     "csípőben addukció, flexió; térdben flexió, berotáció"
+    ],
+    [
+     "Példa",
+     "az egyetlen adduktor, amely a térdre is hat"
+    ]
+   ],
+   "dia": "6/45",
+   "fej": 7
+  },
+  "Elülső sípcsonti izom": {
+   "kot": true,
+   "lat": "M. tibialis anterior",
+   "sor": [
+    [
+     "Eredés",
+     "sípcsont külső bütyke és külső felszíne, csontközti hártya"
+    ],
+    [
+     "Tapadás",
+     "belső ékcsont, 1. lábközépcsont"
+    ],
+    [
+     "Működés",
+     "dorzálflexió, inverzió (szupináció)"
+    ],
+    [
+     "Példa",
+     "sarokra érkezés futásnál; a sípcsont mellett tapintható, sok futástól fájhat"
+    ]
+   ],
+   "dia": "6/51",
+   "fej": 7
+  },
+  "Hosszú ujjfeszítő izom": {
+   "kot": true,
+   "lat": "M. extensor digitorum longus",
+   "sor": [
+    [
+     "Eredés",
+     "sípcsont külső bütyke, csontközti hártya, szárkapocscsont feje"
+    ],
+    [
+     "Tapadás",
+     "2–5. ujj középső és körömperce"
+    ],
+    [
+     "Működés",
+     "a 2–5. ujj feszítése, dorzálflexió"
+    ],
+    [
+     "Példa",
+     "a lábujjak felhúzása lendítéskor"
+    ]
+   ],
+   "dia": "6/52",
+   "fej": 7
+  },
+  "Hosszú öregujjfeszítő izom": {
+   "kot": false,
+   "lat": "M. extensor hallucis longus",
+   "sor": [
+    [
+     "Eredés",
+     "szárkapocscsont teste, csontközti hártya"
+    ],
+    [
+     "Tapadás",
+     "az öregujj körömperce"
+    ],
+    [
+     "Működés",
+     "az öregujj feszítése, dorzálflexió; a teszt szerint inverzió is"
+    ],
+    [
+     "Példa",
+     "az öregujj felemelése a talajról"
+    ]
+   ],
+   "dia": "6/53",
+   "fej": 7
+  },
+  "Háromfejű lábikraizom": {
+   "kot": true,
+   "lat": "M. triceps surae",
+   "sor": [
+    [
+     "Eredés",
+     "két izomból áll: kétfejű lábikraizom és gázlóizom"
+    ],
+    [
+     "Tapadás",
+     "sarokgumó (<em>tuber calcanei</em>), az <strong>Achilles-ínnal</strong>"
+    ],
+    [
+     "Működés",
+     "plantárflexió"
+    ],
+    [
+     "Példa",
+     "lábujjhegyre állás, elrugaszkodás"
+    ]
+   ],
+   "dia": "6/56–57",
+   "fej": 7
+  },
+  "Kétfejű lábikraizom": {
+   "kot": true,
+   "lat": "M. gastrocnemius",
+   "sor": [
+    [
+     "Eredés",
+     "a <strong>combcsont</strong> belső és külső térddudora (<em>epicondylus medialis, lateralis</em>)"
+    ],
+    [
+     "Tapadás",
+     "sarokgumó, Achilles-ín"
+    ],
+    [
+     "Működés",
+     "plantárflexió; térdben flexió is"
+    ],
+    [
+     "Példa",
+     "felugrás, sprint: <strong>nyújtott</strong> térddel erősíted"
+    ]
+   ],
+   "dia": "6/57",
+   "fej": 7
+  },
+  "Gázlóizom": {
+   "kot": true,
+   "lat": "M. soleus",
+   "sor": [
+    [
+     "Eredés",
+     "sípcsont (<em>linea musculi solei</em>) és szárkapocscsont feje"
+    ],
+    [
+     "Tapadás",
+     "sarokgumó, Achilles-ín"
+    ],
+    [
+     "Működés",
+     "csak plantárflexió"
+    ],
+    [
+     "Példa",
+     "állás, hosszútávfutás: <strong>hajlított</strong> térddel (ülő vádliemelés) erősíted"
+    ]
+   ],
+   "dia": "6/57",
+   "fej": 7
+  },
+  "Talpi izom": {
+   "kot": false,
+   "lat": "M. plantaris",
+   "sor": [
+    [
+     "Eredés",
+     "combcsont külső térddudora"
+    ],
+    [
+     "Tapadás",
+     "sarokgumó, Achilles-ín"
+    ],
+    [
+     "Működés",
+     "térdben flexió"
+    ],
+    [
+     "Példa",
+     "vékony, kis erejű izom"
+    ]
+   ],
+   "dia": "7/12",
+   "fej": 7
+  },
+  "Hátulsó sípcsonti izom": {
+   "kot": true,
+   "lat": "M. tibialis posterior",
+   "sor": [
+    [
+     "Eredés",
+     "sípcsont és szárkapocscsont teste, csontközti hártya"
+    ],
+    [
+     "Tapadás",
+     "sajkacsont, belső ékcsont"
+    ],
+    [
+     "Működés",
+     "plantárflexió, inverzió (szupináció)"
+    ],
+    [
+     "Példa",
+     "a hosszanti <strong>lábboltozat</strong> fő tartóizma"
+    ]
+   ],
+   "dia": "6/60",
+   "fej": 7
+  },
+  "Hosszú ujjhajlító izom": {
+   "kot": true,
+   "lat": "M. flexor digitorum longus",
+   "sor": [
+    [
+     "Eredés",
+     "sípcsont teste"
+    ],
+    [
+     "Tapadás",
+     "2–5. ujj körömperce"
+    ],
+    [
+     "Működés",
+     "a 2–5. ujj hajlítása, plantárflexió"
+    ],
+    [
+     "Példa",
+     "kapaszkodás a talajba mezítláb"
+    ]
+   ],
+   "dia": "6/58",
+   "fej": 7
+  },
+  "Hosszú öregujjhajlító izom": {
+   "kot": false,
+   "lat": "M. flexor hallucis longus",
+   "sor": [
+    [
+     "Eredés",
+     "szárkapocscsont teste, csontközti hártya"
+    ],
+    [
+     "Tapadás",
+     "az öregujj körömperce"
+    ],
+    [
+     "Működés",
+     "az öregujj hajlítása, plantárflexió"
+    ],
+    [
+     "Példa",
+     "az elrugaszkodás utolsó pillanata, balett"
+    ]
+   ],
+   "dia": "6/58",
+   "fej": 7
+  },
+  "Térdárki izom": {
+   "kot": false,
+   "lat": "M. popliteus",
+   "sor": [
+    [
+     "Eredés",
+     "combcsont külső bütyke felett"
+    ],
+    [
+     "Tapadás",
+     "sípcsont teste, hátsó felszín"
+    ],
+    [
+     "Működés",
+     "térdben flexió"
+    ],
+    [
+     "Példa",
+     "a nyújtott térd „kioldása”"
+    ]
+   ],
+   "dia": "6/59, 7/12",
+   "fej": 7
+  },
+  "Hosszú szárkapcsi izom": {
+   "kot": true,
+   "lat": "M. peroneus longus (m. fibularis longus)",
+   "sor": [
+    [
+     "Eredés",
+     "szárkapocscsont feje és teste"
+    ],
+    [
+     "Tapadás",
+     "belső ékcsont, 1. lábközépcsont; az ina a <strong>talp alatt</strong> megy át"
+    ],
+    [
+     "Működés",
+     "plantárflexió, everzió (pronáció)"
+    ],
+    [
+     "Példa",
+     "a boka védelme kifordulás ellen"
+    ]
+   ],
+   "dia": "6/62, 7/13",
+   "fej": 7
+  },
+  "Rövid szárkapcsi izom": {
+   "kot": false,
+   "lat": "M. peroneus brevis",
+   "sor": [
+    [
+     "Eredés",
+     "szárkapocscsont teste, külső felszín"
+    ],
+    [
+     "Tapadás",
+     "5. lábközépcsont"
+    ],
+    [
+     "Működés",
+     "plantárflexió, everzió"
+    ],
+    [
+     "Példa",
+     "rándulásnál a tapadása is sérülhet"
+    ]
+   ],
+   "dia": "6/62, 7/13",
+   "fej": 7
+  }
+ },
+ "csontok": {
+  "Felső végtag|Kulcscsont": [
+   [
+    "Hová tartozik?",
+    "vállöv"
+   ],
+   [
+    "Mivel ízesül?",
+    "szegycsont, lapocka (vállcsúcs)"
+   ],
+   [
+    "Fontos részei",
+    "szegycsonti vég, test, vállcsúcsi vég"
+   ]
+  ],
+  "Felső végtag|Lapocka": [
+   [
+    "Hová tartozik?",
+    "vállöv"
+   ],
+   [
+    "Mivel ízesül?",
+    "kulcscsont, karcsont"
+   ],
+   [
+    "Fontos részei",
+    "tövis, vállcsúcs (<em>acromion</em>), hollócsőrnyúlvány, vállízületi árok"
+   ]
+  ],
+  "Felső végtag|Karcsont": [
+   [
+    "Hová tartozik?",
+    "kar"
+   ],
+   [
+    "Mivel ízesül?",
+    "lapocka, orsócsont, singcsont"
+   ],
+   [
+    "Fontos részei",
+    "fej, nagy és kis gumó, deltaizom érdessége, külső és belső könyökdudor, trochlea, fejecske"
+   ]
+  ],
+  "Felső végtag|Orsócsont": [
+   [
+    "Hová tartozik?",
+    "alkar, a hüvelykujj felől"
+   ],
+   [
+    "Mivel ízesül?",
+    "karcsont, singcsont, kéztő"
+   ],
+   [
+    "Fontos részei",
+    "fej, nyak, orsócsonti érdesség, íróvesszőnyúlvány, kéztői ízületi felszín"
+   ]
+  ],
+  "Felső végtag|Singcsont": [
+   [
+    "Hová tartozik?",
+    "alkar, a kisujj felől"
+   ],
+   [
+    "Mivel ízesül?",
+    "karcsont, orsócsont"
+   ],
+   [
+    "Fontos részei",
+    "könyökcsúcs (<em>olecranon</em>), koronanyúlvány, singcsonti érdesség, fej, íróvesszőnyúlvány"
+   ]
+  ],
+  "Felső végtag|Kéztőcsontok": [
+   [
+    "Hová tartozik?",
+    "kéz"
+   ],
+   [
+    "Mivel ízesül?",
+    "orsócsont, egymás, kézközép"
+   ],
+   [
+    "Fontos részei",
+    "8 köbös csont"
+   ]
+  ],
+  "Felső végtag|Kézközépcsontok": [
+   [
+    "Hová tartozik?",
+    "kéz"
+   ],
+   [
+    "Mivel ízesül?",
+    "kéztő, ujjpercek"
+   ],
+   [
+    "Fontos részei",
+    "5 csont"
+   ]
+  ],
+  "Felső végtag|Ujjpercek": [
+   [
+    "Hová tartozik?",
+    "kéz"
+   ],
+   [
+    "Mivel ízesül?",
+    "kézközép, egymás"
+   ],
+   [
+    "Fontos részei",
+    "hüvelykujj 2, a többi ujj 3-3"
+   ]
+  ],
+  "Törzs|Csigolya": [
+   [
+    "Hová tartozik?",
+    "gerincoszlop"
+   ],
+   [
+    "Mivel ízesül?",
+    "a szomszédos csigolyák; a hátiak a bordákkal is, az atlas a koponyával is"
+   ],
+   [
+    "Fontos részei",
+    "test, ív, 1 tövisnyúlvány, 2 harántnyúlvány, 4 ízületi nyúlvány"
+   ]
+  ],
+  "Törzs|Keresztcsont": [
+   [
+    "Hová tartozik?",
+    "gerincoszlop <strong>és</strong> medenceöv"
+   ],
+   [
+    "Mivel ízesül?",
+    "5. ágyéki csigolya, két medencecsont, farokcsont"
+   ],
+   [
+    "Fontos részei",
+    "alap, csúcs, fül alakú ízületi felszín, csatorna, 4 pár lyuk"
+   ]
+  ],
+  "Törzs|Farokcsont": [
+   [
+    "Hová tartozik?",
+    "gerincoszlop"
+   ],
+   [
+    "Mivel ízesül?",
+    "keresztcsont"
+   ],
+   [
+    "Fontos részei",
+    "3–6 csigolya"
+   ]
+  ],
+  "Törzs|Borda": [
+   [
+    "Hová tartozik?",
+    "mellkas"
+   ],
+   [
+    "Mivel ízesül?",
+    "háti csigolyák; az 1–7. pár a szegycsonttal is"
+   ],
+   [
+    "Fontos részei",
+    "fej, nyak, gumó; 7 pár valódi, 5 pár álborda (ebből 2 pár lengő)"
+   ]
+  ],
+  "Törzs|Szegycsont": [
+   [
+    "Hová tartozik?",
+    "mellkas"
+   ],
+   [
+    "Mivel ízesül?",
+    "kulcscsont, 1–7. borda"
+   ],
+   [
+    "Fontos részei",
+    "markolat, test, kardnyúlvány"
+   ]
+  ],
+  "Alsó végtag|Medencecsont": [
+   [
+    "Hová tartozik?",
+    "medenceöv"
+   ],
+   [
+    "Mivel ízesül?",
+    "keresztcsont, combcsont; a másik medencecsonttal porcosan (<em>symphysis</em>)"
+   ],
+   [
+    "Fontos részei",
+    "csípőcsont, ülőcsont, szeméremcsont; ízvápa (<em>acetabulum</em>)"
+   ]
+  ],
+  "Alsó végtag|Combcsont": [
+   [
+    "Hová tartozik?",
+    "comb"
+   ],
+   [
+    "Mivel ízesül?",
+    "medencecsont, sípcsont, térdkalács"
+   ],
+   [
+    "Fontos részei",
+    "fej, nyak, nagy- és kistompor, külső és belső ízületi bütyök"
+   ]
+  ],
+  "Alsó végtag|Térdkalács": [
+   [
+    "Hová tartozik?",
+    "comb"
+   ],
+   [
+    "Mivel ízesül?",
+    "combcsont"
+   ],
+   [
+    "Fontos részei",
+    "hátul ízületi felszín"
+   ]
+  ],
+  "Alsó végtag|Sípcsont": [
+   [
+    "Hová tartozik?",
+    "lábszár, belül"
+   ],
+   [
+    "Mivel ízesül?",
+    "combcsont, szárkapocscsont, ugrócsont"
+   ],
+   [
+    "Fontos részei",
+    "tibiaplató, külső és belső ízületi bütyök, sípcsonti érdesség, belső boka"
+   ]
+  ],
+  "Alsó végtag|Szárkapocscsont": [
+   [
+    "Hová tartozik?",
+    "lábszár, kívül"
+   ],
+   [
+    "Mivel ízesül?",
+    "sípcsont, ugrócsont; a combcsonttal <strong>nem</strong>"
+   ],
+   [
+    "Fontos részei",
+    "fej, külső boka"
+   ]
+  ],
+  "Alsó végtag|Ugrócsont": [
+   [
+    "Hová tartozik?",
+    "láb, lábtő"
+   ],
+   [
+    "Mivel ízesül?",
+    "sípcsont, szárkapocscsont, sarokcsont, sajkacsont"
+   ],
+   [
+    "Fontos részei",
+    "pörgő (<em>trochlea tali</em>)"
+   ]
+  ],
+  "Alsó végtag|Sarokcsont": [
+   [
+    "Hová tartozik?",
+    "láb, lábtő"
+   ],
+   [
+    "Mivel ízesül?",
+    "ugrócsont, köbcsont"
+   ],
+   [
+    "Fontos részei",
+    "itt tapad az Achilles-ín"
+   ]
+  ],
+  "Alsó végtag|Sajkacsont": [
+   [
+    "Hová tartozik?",
+    "láb, lábtő"
+   ],
+   [
+    "Mivel ízesül?",
+    "ugrócsont, három ékcsont"
+   ]
+  ],
+  "Alsó végtag|Köbcsont": [
+   [
+    "Hová tartozik?",
+    "láb, lábtő"
+   ],
+   [
+    "Mivel ízesül?",
+    "sarokcsont, külső ékcsont, 4–5. lábközépcsont"
+   ]
+  ],
+  "Alsó végtag|Ékcsontok": [
+   [
+    "Hová tartozik?",
+    "láb, lábtő"
+   ],
+   [
+    "Mivel ízesül?",
+    "sajkacsont, egymás, 1–3. lábközépcsont; a külső a köbcsonttal is"
+   ],
+   [
+    "Fontos részei",
+    "3 csont: belső, középső, külső"
+   ]
+  ],
+  "Alsó végtag|Lábközépcsontok": [
+   [
+    "Hová tartozik?",
+    "láb"
+   ],
+   [
+    "Mivel ízesül?",
+    "lábtő, ujjpercek"
+   ],
+   [
+    "Fontos részei",
+    "5 csont"
+   ]
+  ],
+  "Alsó végtag|Ujjpercek": [
+   [
+    "Hová tartozik?",
+    "láb"
+   ],
+   [
+    "Mivel ízesül?",
+    "lábközép, egymás"
+   ],
+   [
+    "Fontos részei",
+    "öregujj 2, a többi ujj 3-3"
+   ]
+  ]
+ },
+ "izuletek": {
+  "Felső végtag|Szegy–kulcscsonti": [
+   [
+    "Csontok: fej és árok",
+    "kulcscsont belső vége; szegycsont bevágása"
+   ],
+   [
+    "Alak",
+    "nyereg (+)"
+   ],
+   [
+    "Működés",
+    "soktengelyű (+)"
+   ],
+   [
+    "Mozgások",
+    "emelés–süllyesztés, előre–hátra csúsztatás, forgás, vállkörzés"
+   ],
+   [
+    "Szalagok, járulékos részek",
+    "porclemez (<em>discus</em>)"
+   ]
+  ],
+  "Felső végtag|Váll–kulcscsonti": [
+   [
+    "Csontok: fej és árok",
+    "kulcscsont külső vége; vállcsúcs"
+   ],
+   [
+    "Alak",
+    "lapos (+)"
+   ],
+   [
+    "Működés",
+    "soktengelyű, kis mozgással (+)"
+   ],
+   [
+    "Mozgások",
+    "ugyanaz, a kettő együtt mozog"
+   ],
+   [
+    "Szalagok, járulékos részek",
+    "hollócsőr–kulcscsonti szalag, porclemez"
+   ]
+  ],
+  "Felső végtag|Váll": [
+   [
+    "Csontok: fej és árok",
+    "fej: karcsont feje; árok: a lapocka vállízületi árka"
+   ],
+   [
+    "Alak",
+    "gömb"
+   ],
+   [
+    "Működés",
+    "soktengelyű szabadízület"
+   ],
+   [
+    "Mozgások",
+    "anteflexió–retroflexió, abdukció–addukció, ki- és berotáció, körbevezetés"
+   ],
+   [
+    "Szalagok, járulékos részek",
+    "<em>labrum glenoidale</em>, bő tok, bicepsz hosszú fejének ina; szalagok és rotátorköpeny"
+   ]
+  ],
+  "Felső végtag|Könyök": [
+   [
+    "Csontok: fej és árok",
+    "karcsont, orsócsont, singcsont: három részízület"
+   ],
+   [
+    "Alak",
+    "gömb + henger + forgó, összetett"
+   ],
+   [
+    "Működés",
+    "csapó-forgó (<em>trochoginglymus</em>)"
+   ],
+   [
+    "Mozgások",
+    "hajlítás–feszítés, pronáció–szupináció"
+   ],
+   [
+    "Szalagok, járulékos részek",
+    "belső és külső oldalszalag, gyűrűs szalag (+)"
+   ]
+  ],
+  "Felső végtag|Kézcsukló": [
+   [
+    "Csontok: fej és árok",
+    "fej: a kéztőcsontok első sora; árok: orsócsont kéztői felszíne"
+   ],
+   [
+    "Alak",
+    "tojás"
+   ],
+   [
+    "Működés",
+    "kéttengelyű"
+   ],
+   [
+    "Mozgások",
+    "flexió–extenzió, radialis–ulnaris abdukció"
+   ],
+   [
+    "Szalagok, járulékos részek",
+    "porclemez a singcsont felől; oldalszalagok (+)"
+   ]
+  ],
+  "Felső végtag|Hüvelykujj töve": [
+   [
+    "Csontok: fej és árok",
+    "kéztőcsont; I. kézközépcsont"
+   ],
+   [
+    "Alak",
+    "nyereg"
+   ],
+   [
+    "Működés",
+    "kéttengelyű"
+   ],
+   [
+    "Mozgások",
+    "oppozíció–repozíció, abdukció–addukció, körbevezetés"
+   ]
+  ],
+  "Felső végtag|Kézközép–ujjperc": [
+   [
+    "Csontok: fej és árok",
+    "fej: kézközépcsont; árok: ujjperc"
+   ],
+   [
+    "Alak",
+    "gömb"
+   ],
+   [
+    "Működés",
+    "korlátozott szabadízület"
+   ],
+   [
+    "Mozgások",
+    "hajlítás–feszítés, közelítés–távolítás, körbevezetés"
+   ],
+   [
+    "Szalagok, járulékos részek",
+    "oldalszalagok (+)"
+   ]
+  ],
+  "Felső végtag|Ujjpercek között": [
+   [
+    "Csontok: fej és árok",
+    "szomszédos ujjpercek"
+   ],
+   [
+    "Alak",
+    "henger"
+   ],
+   [
+    "Működés",
+    "egytengelyű csapó"
+   ],
+   [
+    "Mozgások",
+    "csak hajlítás–feszítés"
+   ],
+   [
+    "Szalagok, járulékos részek",
+    "oldalszalagok (+)"
+   ]
+  ],
+  "Törzs|Felső fejízület": [
+   [
+    "Csontok: fej és árok",
+    "fej: koponya nyakszirtcsontja; árok: atlas"
+   ],
+   [
+    "Alak",
+    "tojás"
+   ],
+   [
+    "Működés",
+    "kéttengelyű"
+   ],
+   [
+    "Mozgások",
+    "bólintás („igen”), kis oldalra hajlítás (+)"
+   ]
+  ],
+  "Törzs|Alsó fejízület": [
+   [
+    "Csontok: fej és árok",
+    "atlas; axis"
+   ],
+   [
+    "Alak",
+    "forgó"
+   ],
+   [
+    "Működés",
+    "egytengelyű"
+   ],
+   [
+    "Mozgások",
+    "fejforgatás („nem”)"
+   ]
+  ],
+  "Törzs|Kisízületek": [
+   [
+    "Csontok: fej és árok",
+    "szomszédos csigolyák alsó és felső ízületi nyúlványai"
+   ],
+   [
+    "Alak",
+    "lapos (+)"
+   ],
+   [
+    "Működés",
+    "kettő között kicsi, összeadódó mozgás"
+   ],
+   [
+    "Mozgások",
+    "előre-, hátra- és oldalra hajlítás, csavarodás"
+   ],
+   [
+    "Szalagok, járulékos részek",
+    "elülső és hátsó hosszú szalag, sárga szalag, nyúlványok közti szalagok; mellette porckorong"
+   ]
+  ],
+  "Törzs|Borda–csigolya": [
+   [
+    "Csontok: fej és árok",
+    "két helyen: bordafej és csigolya, bordagumó és harántnyúlvány"
+   ],
+   [
+    "Alak",
+    "forgó"
+   ],
+   [
+    "Működés",
+    "egytengelyű, tengelye a bordanyak"
+   ],
+   [
+    "Mozgások",
+    "a borda emelkedése–süllyedése"
+   ]
+  ],
+  "Alsó végtag|Keresztcsont–csípőcsonti": [
+   [
+    "Csontok: fej és árok",
+    "keresztcsont és medencecsont fül alakú felszíne"
+   ],
+   [
+    "Alak",
+    "lapos (+)"
+   ],
+   [
+    "Működés",
+    "feszes (+)"
+   ],
+   [
+    "Mozgások",
+    "alig mozog (+)"
+   ],
+   [
+    "Szalagok, járulékos részek",
+    "erős szalagok (+)"
+   ]
+  ],
+  "Alsó végtag|Csípő": [
+   [
+    "Csontok: fej és árok",
+    "fej: combcsont feje; árok: <em>acetabulum</em>"
+   ],
+   [
+    "Alak",
+    "gömb, azon belül dió"
+   ],
+   [
+    "Működés",
+    "soktengelyű szabadízület"
+   ],
+   [
+    "Mozgások",
+    "mint a váll, de kisebb"
+   ],
+   [
+    "Szalagok, járulékos részek",
+    "<em>labrum acetabuli</em>; csípő–, szemérem– és ülő–combcsont szalag"
+   ]
+  ],
+  "Alsó végtag|Térd": [
+   [
+    "Csontok: fej és árok",
+    "fej: combcsont két bütyke; árok: tibiaplató; térdkalács"
+   ],
+   [
+    "Alak",
+    "kettős fej és árok"
+   ],
+   [
+    "Működés",
+    "csapó-forgó (<em>trochoginglymus</em>)"
+   ],
+   [
+    "Mozgások",
+    "hajlítás–feszítés; forgatás csak hajlítva; záró forgás"
+   ],
+   [
+    "Szalagok, járulékos részek",
+    "2 meniszkusz, 2 keresztszalag, 2 oldalszalag, térdkalácsszalag, térdkalácstartó szalagok"
+   ]
+  ],
+  "Alsó végtag|Sípcsont–szárkapocs": [
+   [
+    "Csontok: fej és árok",
+    "sípcsont külső bütyke; szárkapocscsont feje"
+   ],
+   [
+    "Alak",
+    "lapos (+)"
+   ],
+   [
+    "Működés",
+    "feszes"
+   ],
+   [
+    "Mozgások",
+    "lényegében nincs"
+   ],
+   [
+    "Szalagok, járulékos részek",
+    "lejjebb csontközti hártya és <em>syndesmosis</em>"
+   ]
+  ],
+  "Alsó végtag|Boka, felső ugróízület": [
+   [
+    "Csontok: fej és árok",
+    "fej: ugrócsont pörgője; árok: bokavilla (sípcsont és szárkapocscsont)"
+   ],
+   [
+    "Alak",
+    "henger"
+   ],
+   [
+    "Működés",
+    "egytengelyű csapó (<em>ginglymus</em>)"
+   ],
+   [
+    "Mozgások",
+    "dorzálflexió, plantárflexió"
+   ],
+   [
+    "Szalagok, járulékos részek",
+    "belül deltaszalag, kívül három szalag (elülső és hátulsó szárkapocs–ugró, szárkapocs–sarok)"
+   ]
+  ],
+  "Alsó végtag|Alsó ugróízület": [
+   [
+    "Csontok: fej és árok",
+    "ugrócsont, sarokcsont, sajkacsont"
+   ],
+   [
+    "Alak",
+    "összetett: henger + gömb"
+   ],
+   [
+    "Működés",
+    "forgó, 45 fokos tengellyel"
+   ],
+   [
+    "Mozgások",
+    "inverzió, everzió"
+   ]
+  ]
+ }
+}

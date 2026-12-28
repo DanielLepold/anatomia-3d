@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="hu"><head><meta charset="utf-8"><title>3D anatómia</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="docs/ikon-192.png"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#146c5a">
+<meta name="description" content="Forgatható 3D anatómia magyarul: csontok, ízületek és izmok a tananyag szerint csoportosítva."><link rel="stylesheet" href="stilus.css">
+<script type="importmap">{"imports":{"three":"./three/three.module.min.js","three/orbit":"./three/OrbitControls.js","three/gltf":"./three/GLTFLoader.js","three/bgu":"./three/BufferGeometryUtils.js"}}</script></head><body>
+<aside id="bal"><header><h1>3D anatómia</h1><input id="keres" type="search" placeholder="Keresés: név vagy latin név" aria-label="Keresés"></header>
+<div id="gyors" role="group" aria-label="Gyors nézetek"></div><div id="talalat" hidden></div><div id="fa"></div>
+<footer><button id="info">Billentyűk és források</button></footer></aside>
+<main id="ter"><canvas id="v" aria-label="Forgatható 3D emberi test"></canvas>
+<div id="felso"><button id="menu">Lista</button><div class="sor" id="nezet" role="group" aria-label="Nézőpont"><button data-n="elol">Elöl</button><button data-n="hatul">Hátul</button><button data-n="jobb">Jobb oldal</button><button data-n="bal">Bal oldal</button></div>
+<div class="sor" id="oldal" role="group" aria-label="Testfél"><button data-o="" class="be">Mindkét fél</button><button data-o="r">Csak a jobb</button><button data-o="l">Csak a bal</button></div>
+<label class="sor cs">Izomréteg <select id="reteg"><option value="1">minden réteg</option><option value="2">felületes nélkül</option><option value="3">csak a mély</option></select></label>
+<label class="sor cs"><input type="checkbox" id="kot"> Csak a kötelező izmok</label><label class="sor cs"><input type="checkbox" id="szin"> Színezés csoport szerint</label></div>
+<div id="also"><button id="vissza" disabled>Visszavonás</button><button id="mind">Alaphelyzet</button></div>
+<div id="cimke" hidden></div><div id="tolt">Modell betöltése…</div></main>
+<aside id="jobb" hidden aria-live="polite"></aside>
+<dialog id="sugo"><h2>Kezelés</h2><table><tr><td>Forgatás</td><td>bal egérgomb húzása</td></tr><tr><td>Eltolás</td><td>jobb egérgomb, vagy Shift és húzás</td></tr><tr><td>Nagyítás</td><td>görgő, kétujjas húzás</td></tr><tr><td>Kijelölés</td><td>kattintás</td></tr><tr><td>Elrejtés</td><td>H</td></tr><tr><td>Csak ez látszik</td><td>I</td></tr><tr><td>Kapcsolódások</td><td>K</td></tr><tr><td>Átlátszó környezet</td><td>X</td></tr><tr><td>Ráközelítés</td><td>F</td></tr><tr><td>Visszavonás</td><td>Z</td></tr><tr><td>Kijelölés törlése</td><td>Esc</td></tr></table>
+<h2>Források</h2><p>Modell: Z-Anatomy (CC BY-SA 4.0), a BodyParts3D alapján (© DBCLS, CC BY-SA 2.1 JP). A felhasznált GLB-export: DrMuratAltun/anatomi-simulatoru. A csoportosítás és a leírások az anatómia előadások alapján készültek.</p><p>„Előadás/dia: 5/15” = 5. előadás, 15. dia. Előadások: 1. csonttan, 2. ízülettan, 3. általános izomtan, 4. törzsizmok, 5. felső végtag, 6. alsó végtag, 7. izomtani összefoglalás.</p><p>Tanulási segédlet, orvosi célra nem használható.</p><p>A „Kapcsolódások” az egész csontot színezi, nem a pontos tapadási helyet. A csontlista részben általános anatómiai kiegészítés; a pontos helyet az Eredés és a Tapadás sor írja le.</p><form method="dialog"><button>Bezárás</button></form></dialog>
+<script type="module" src="app.js"></script></body></html>
