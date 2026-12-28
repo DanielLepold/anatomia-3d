@@ -1,6 +1,6 @@
 # 3D anatómia
 
-Forgatható, magyar nyelvű 3D anatómia sporttudományi tanulmányokhoz. Csontok, ízületek, izmok és a legfontosabb idegek a tananyag szerint csoportosítva, kiegészítésként a belső szervekkel.
+Forgatható, magyar nyelvű 3D anatómia sporttudományi tanulmányokhoz. Csontok, ízületek, izmok és a legfontosabb idegek a tananyag szerint csoportosítva, a belső szervekkel együtt.
 
 ![A deltaizom és a csontok, amelyekhez kapcsolódik](docs/kep.jpg)
 
@@ -10,7 +10,7 @@ Forgatható, magyar nyelvű 3D anatómia sporttudományi tanulmányokhoz. Csonto
 - **Kattintásra megmutatja, minek a része**, például: Izmok › A felső végtag izmai › Vállizmok › Rotátorköpeny. Mellette ott az eredés, a tapadás és a működés.
 - **Kapcsolódások**: csak a kijelölt izom és a csontjai látszanak. Piros csontról ered, kék csontra tapad, a lila mindkettő. Csontnál a róla eredő és a rá tapadó izmokat mutatja.
 - **Részei a csonton**: a kijelölt csont megnevezett részei (tövis, vállcsúcs, gumó, könyökdudor…) kivezetett feliratokkal, forgatható módon. Egy részre kattintva a csont odafordul.
-- **Belső szervek**: légzés, szív és erek, emésztés, kiválasztás, mirigyek, nyirokszervek, rövid leírással. A listából választott szerv körül minden más átlátszó lesz.
+- **Belső szervek**: légzés, szív és erek, emésztés, kiválasztás, mirigyek, nyirokszervek. Az élettan tananyagában is szereplő szerveknél ott a tankönyv oldalszáma. A listából választott szerv körül minden más átlátszó lesz.
 - **Izomrétegek**: a felületes izmok lehámozhatók.
 - Keresés magyar és latin névre, csak a kötelező izmok, csak az egyik testfél, színezés csoport szerint.
 
@@ -37,7 +37,7 @@ Macen elég az `inditas.command` fájlra duplán kattintani.
 - A csontrészek jelölői a Z-Anatomy címkepontjai a csont felszínére igazítva; néhányat a csont alakja alapján pontosítottunk.
 - Az izmok halvány, inas végeit a program az izom alakjából becsüli, ez csak szemléltetés.
 - A leírások az anatómia előadások alapján készültek; az izmok és csontok kapcsolatlistája részben általános anatómiai kiegészítés.
-- A belső szervek leírása általános élettani ismeret, nem az előadásokból való. A modell férfi testet ábrázol. Az agy hiányzik, mert a forrásmodell licence nem egyértelmű. A vese másik, szabadon továbbadható modellből való, ezért a húgyvezeték nem illeszkedik hozzá tökéletesen.
+- Az „Élettan” címkés szervek leírása Osváth Péter *Sportélettan, sportegészségtan* tankönyvének tartalmát foglalja össze saját szavakkal, oldalszámmal. A „Kiegészítés” sorok és a „nincs a tananyagban” címkés szervek általános ismeretek. A modell férfi testet ábrázol. Az agy hiányzik, mert a forrásmodell licence nem egyértelmű. A vese másik, szabadon továbbadható modellből való, ezért a húgyvezeték nem illeszkedik hozzá tökéletesen.
 - Tanulási segédlet, orvosi célra nem használható.
 
 ## Szerkesztés
