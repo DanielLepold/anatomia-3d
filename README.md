@@ -18,15 +18,18 @@ Forgatható, magyar nyelvű 3D anatómia sporttudományi tanulmányokhoz. Csonto
 
 ## Használat
 
-**1. Egyetlen fájl, telepítés nélkül.** Töltsd le az `anatomia-3d.html` fájlt a Releases oldalról, és nyisd meg dupla kattintással. Windowson és Macen is megy, internet nélkül.
+Töltsd le az `anatomia-3d.zip` fájlt a Releases oldalról, és **csomagold ki**. Utána két lehetőség van:
 
-**2. Saját gépen, a forrásból.** A mappában futtasd, majd nyisd meg a <http://localhost:8123> címet:
+**1. Szerver nélkül (a legegyszerűbb).** Nyisd meg dupla kattintással az `anatomia-3d.html` fájlt. Nem kell hozzá telepítés vagy internet.
 
-```bash
-python3 -m http.server 8123 --bind 127.0.0.1
-```
+**2. Localhoston.** Windowson az `inditas.bat`, Macen az `inditas.command` fájlra kattints duplán. A böngésző magától megnyílik a <http://localhost:8123> címen. Leállítás: zárd be az indító ablakát. Windowsra semmit nem kell telepíteni; Macen Python 3 kell hozzá, nélküle az egyfájlos változat nyílik meg.
 
-Macen elég az `inditas.command` fájlra duplán kattintani.
+Ha a gép figyelmeztet, mert a fájl az internetről származik:
+
+- **Windows:** További információ › Futtatás mindenképpen.
+- **Mac:** Rendszerbeállítások › Adatvédelem és biztonság › Megnyitás mindenképp.
+
+A két indító a forráskód mappájából is működik.
 
 **3. Weboldalként.** A mappa bármilyen statikus tárhelyről működik, GitHub Pagesről is. Onnan a Chrome és az Edge alkalmazásként is telepíti, és az első megnyitás után internet nélkül is elindul.
 
@@ -50,9 +53,11 @@ Macen elég az `inditas.command` fájlra duplán kattintani.
 | `app.js`, `index.html`, `stilus.css` | a felület |
 | `eszkozok/vese.py` | a vesék átvétele a BodyParts3D-ből |
 | `eszkozok/egyfajl.py` | elkészíti a `dist/anatomia-3d.html` fájlt |
+| `inditas.bat`, `szerver.ps1`, `inditas.command` | indítás localhoston Windowson és Macen |
+| `eszkozok/csomag.py` | elkészíti a letölthető `dist/anatomia-3d.zip` csomagot |
 | `eszkozok/karcsusit.py` | kiveszi a modellből a nem használt darabokat |
 
-Módosítás után: `python3 epit.py && python3 eszkozok/egyfajl.py`. Csak Python kell hozzá, más csomag nem.
+Módosítás után: `python3 epit.py && python3 eszkozok/csomag.py`. Csak Python kell hozzá, más csomag nem.
 
 ## Licenc
 
