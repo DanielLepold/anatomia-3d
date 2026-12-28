@@ -23,7 +23,7 @@ R.setAnimationLoop(t=>{if(anim){anim.t0??=t;const k=Math.min(1,(t-anim.t0)/450),
 vaszon.addEventListener('pointerdown',()=>anim=null);
 const IR={elol:[0,.02,1],hatul:[0,.02,-1],jobb:[-1,.02,0],bal:[1,.02,0]};
 let fok=null; // amire legutóbb ráközelítettünk: a nézőpontgombok ezt tartják középen
-function repul(ms,ir){const dob=doboz(ms);if(dob.isEmpty())return;fok=ms;const g=dob.getBoundingSphere(new THREE.Sphere()),v=dob.getSize(new THREE.Vector3()),f=Math.tan(kam.fov*Math.PI/360);
+function repul(ms,ir,kozel){const dob=kozel||doboz(ms);if(dob.isEmpty())return;fok=ms;const g=dob.getBoundingSphere(new THREE.Sphere()),v=dob.getSize(new THREE.Vector3()),f=Math.tan(kam.fov*Math.PI/360);
   const w=Math.hypot(v.x,v.z),l=Math.max(Math.max(v.y/2,w/2/kam.aspect)/f*(reszek?1.32:1.15)+w/2,reszek?.1:.22),d0=kam.position.clone().sub(O.target);
   anim={c0:O.target.clone(),c1:g.center,d0:d0.clone().normalize(),d1:ir?new THREE.Vector3(...ir).normalize():d0.clone().normalize(),l0:d0.length(),l1:l};
   if(matchMedia('(prefers-reduced-motion:reduce)').matches)anim.t0=-1e9;kell=true}
@@ -73,7 +73,7 @@ function rajzol(){const ki=reszei(kijel),ka=kapcs?kapcsolt(kijel):null,ret=+$('r
     m.visible=reszek?reszek.ms.has(m):v&&(!oldal||!old||old===oldal);
     const M=m.material;M.color.copy(csz?csSzin[e.g]:alap);M.emissive.set(0);
     const sajat=k&&(!kijel.old||!old||old===kijel.old);
-    if(reszek||termeszetes);else if(sajat){M.color.set(ka&&kijel.g&&e.szin==='porc'?'#4f9fc4':KI);if(kijel.f&&e.da.length>2&&f===kijel.f)M.emissive.set('#0c5a34')}
+    if(reszek?.szin)M.color.set(reszek.szin.get(m)||alap);else if(reszek||termeszetes);else if(sajat){M.color.set(ka&&kijel.g&&e.szin==='porc'?'#4f9fc4':KI);if(kijel.f&&e.da.length>2&&f===kijel.f)M.emissive.set('#0c5a34')}
     else if(ka&&e.r==='iskelet'&&(!kijel.old||!old||old===kijel.old)){const a=ka.er.has(e.id),b=ka.ta.has(e.id);if(a||b)M.color.set(a&&b?EGY:a?ER:TA)}
     const at=!reszek&&atlatszo&&kijel&&!sajat&&!(ka&&(ka.er.has(e.id)||ka.ta.has(e.id)||ka.egy.has(e.id)))||(e.tok&&!sajat), at0=M.transparent;
     M.transparent=at;M.opacity=at?(e.tok&&!atlatszo?.4:.13):1;M.depthWrite=!at;if(at0!==at)M.needsUpdate=true;m.renderOrder=at?1:0}
@@ -111,10 +111,13 @@ function panel(){const p=$('jobb');p.replaceChildren();p.hidden=!kijel;if(!kijel
   if(kijel.e&&(kijel.f||kijel.old)){const o={r:'jobb oldali',l:'bal oldali'}[kijel.old];p.append(h('div',{className:'resz',textContent:'Kattintott rész: '+[kijel.f||x.nev,o].filter(Boolean).join(', ')}))}
   if(x.leir)p.append(h('p',{innerHTML:x.leir}));if(x.megj)p.append(h('p',{innerHTML:x.megj}));
   const k=kapcsolt(kijel),van=k.er.size+k.ta.size+k.egy.size>0||tapado(x).length>0,b=h('div',{className:'gombok'});
-  for(const [t,f,a] of [...(kijel.e&&vanResz(x)?[['Részei a csonton',reszKi,!!reszek]]:[]),['Elrejtés',rejt],['Csak ez',csakez,!!izolalt&&!kapcs],...(van?[['Kapcsolódások',kapcsol,kapcs]]:[]),['Átlátszó környezet',atl,atlatszo],['Ráközelítés',kozelit]]){const g=h('button',{textContent:t,className:a?'be':''});if(a!==undefined)g.ariaPressed=a;g.onclick=f;b.append(g)}p.append(b);
-  if(reszek){const l=(c,v)=>v.length&&cim(c,h('ul',{className:'lista'},...v.map(q=>{const b=h('button',{textContent:q.nev,className:reszek.ez===q?'ez':''});b.onclick=()=>reszre(q);return h('li',{},b,...(q.lat?[' ',h('small',{textContent:q.lat})]:[]))})));
+  for(const [t,f,a] of [...(kijel.e&&vanResz(x)?[['Részei a csonton',reszKi,!!reszek&&!reszek.szin]]:[]),['Elrejtés',rejt],['Csak ez',csakez,!!izolalt&&!kapcs],...(van?[['Kapcsolódások',kapcsol,kapcs]]:[]),['Átlátszó környezet',atl,atlatszo],['Ráközelítés',kozelit]]){const g=h('button',{textContent:t,className:a?'be':''});if(a!==undefined)g.ariaPressed=a;g.onclick=f;b.append(g)}p.append(b);
+  if(reszek&&!reszek.szin){const l=(c,v)=>v.length&&cim(c,h('ul',{className:'lista'},...v.map(q=>{const b=h('button',{textContent:q.nev,className:reszek.ez===q?'ez':''});b.onclick=()=>reszre(q);return h('li',{},b,...(q.lat?[' ',h('small',{textContent:q.lat})]:[]))})));
     l('Fontos részei',reszek.p.filter(q=>q.fo));l('Izmok eredési, tapadási helyei és más részek',reszek.p.filter(q=>!q.fo));if(reszek.megj)p.append(h('p',{className:'forras',textContent:reszek.megj}))}
-  if(x.sor?.length){const d=h('dl');x.sor.forEach(([a,t])=>d.append(h('dt',{textContent:a}),h('dd',{innerHTML:t})));p.append(d)}
+  if(x.sor?.length){const d=h('dl');x.sor.forEach(([a,t])=>{const dd=h('dd',{innerHTML:t});d.append(h('dt',{textContent:a}),dd);if(a!=='Mivel ízesül?'||!x.szom)return;
+    const be=!!reszek?.szin,g=h('button',{id:'szomGomb',textContent:'Mutasd',className:'kicsi'+(be?' be':''),ariaPressed:be});g.onclick=szomKi;dd.append(' ',g);
+    if(be){const s=(c,t)=>{const j=h('span',{className:'jel'});j.style.background=c;return h('li',{},j,t)};
+      dd.append(h('ul',{className:'lista'},s(KI,x.nev+' (kijelölve)'),...reszek.p.map(q=>{const b=h('button',{textContent:q.nev,className:reszek.ez===q?'ez':''});b.onclick=()=>reszre(q);return s(q.sz,b)})),h('p',{className:'forras',textContent:'Kattints egy csontra a listában: odaközelít a kapcsolathoz.'}))}});p.append(d)}
   if(kijel.e&&k.er.size)cim('Innen ered',csontLista(k.er,ER));if(kijel.e&&k.ta.size)cim('Ide tapad',csontLista(k.ta,TA));if(k.egy.size)cim('Érintett csontok',csontLista(k.egy));
   if(x.r==='iskelet'){const er=Object.values(E).filter(e=>e.er?.includes(x.id)),ta=Object.values(E).filter(e=>e.ta?.includes(x.id)),iz=Object.values(G).filter(g=>g.csontok?.includes(x.id));
     const l=(v,g)=>h('ul',{className:'lista'},...v.map(e=>h('li',{},link(e,g))));if(iz.length)cim('Ízületei',l(iz,true));if(er.length)cim('Innen eredő izmok',l(er));if(ta.length)cim('Ide tapadó izmok',l(ta))}
@@ -129,10 +132,27 @@ function kapcsol(){if(!kijel)return;reszek=null;ment();if(kapcs){kapcs=false;izo
   rajzol();panel();const iz=kijel.g?.csontok||E[x?.id]?.r==='eklem';repul(latszik().filter(m=>iz&&kapcs?reszei(kijel).has(m.userData.e.id):true))}
 function atl(){reszek=null;magatol=false;atlatszo=!atlatszo;rajzol();panel()}
 function kozelit(){if(kijel)repul(latszik().filter(m=>reszei(kijel).has(m.userData.e.id)&&(!kijel.old||!m.userData.old||m.userData.old===kijel.old)))}
-function vissza(){if(reszek){reszKi();return}const e=elozmeny.pop();if(!e)return;[be,izolalt,kapcs]=e;$('vissza').disabled=!elozmeny.length;rajzol();panel()}
+function vissza(){if(reszek){reszBe();return}const e=elozmeny.pop();if(!e)return;[be,izolalt,kapcs]=e;$('vissza').disabled=!elozmeny.length;rajzol();panel()}
 // ---------- a csont részei, kivezetett feliratokkal
 const vanResz=e=>e.pont||e.r==='iskelet'&&new Set(e.da.map(d=>d[1]).filter(Boolean)).size>1;
-function reszKi(){const e=kijel?.e;if(!e||!vanResz(e))return;if(reszek){reszek=null;$('vissza').disabled=!elozmeny.length;rajzol();panel();kozelit();return}
+function reszBe(){reszek=null;$('vissza').disabled=!elozmeny.length;rajzol();panel();kozelit()}
+// ---------- mivel ízesül: a csont és szomszédai, feliratokkal az érintkezési pontokon
+const SZOMSZ=['#e0873a','#4a86d0','#a565c0','#cfa92a','#c9566b'];
+function erint(A,B){ // két darabhalmaz legközelebbi helye
+  const cs=(m,db)=>{const p=m.geometry.attributes.position,l=Math.max(1,Math.floor(p.count/db)),r=[];for(let i=0;i<p.count;i+=l)r.push(new THREE.Vector3().fromBufferAttribute(p,i).applyMatrix4(m.matrixWorld));return r};
+  const tav=(a,b)=>Math.hypot(...['x','y','z'].map(k=>Math.max(0,a.min[k]-b.max[k],b.min[k]-a.max[k]))),par=A.flatMap(a=>B.map(b=>[a,b,tav(doboz([a]),doboz([b]))])).sort((x,y)=>x[2]-y[2]);
+  let jo=1e9,ki=null;for(const [a,b,t] of par){if(t>=jo)break;const pa=cs(a,900),pb=cs(b,900);let d=1e9;for(const u of pa)for(const v of pb){const x=u.distanceToSquared(v);if(x<d)d=x}d=Math.sqrt(d);if(d<jo){jo=d;ki=[pa,pb]}}
+  const [pa,pb]=ki,c=new THREE.Vector3();let n=0;for(const v of pb){let d=1e9;for(const u of pa)d=Math.min(d,u.distanceToSquared(v));if(Math.sqrt(d)<=jo+.0025){c.add(v);n++}}return c.divideScalar(n)}
+function szomKi(){const e=kijel?.e;if(!e?.szom)return;if(reszek?.szin){reszBe();return}
+  const o=kijel.old||'r',sajat=e.mesh.filter(m=>!m.userData.old||m.userData.old===o),paros=sajat.some(m=>m.userData.old)&&!sajat.some(m=>!m.userData.old)&&e.id!=='borda',szin=new Map(sajat.map(m=>[m,KI])),p=[];
+  e.szom.forEach(([ids,nev,szu,mas],i)=>{const ms=ids.flatMap(id=>E[id].mesh).filter(m=>(!szu||new RegExp(szu).test(m.userData.f))&&(!m.userData.old||(mas?m.userData.old!==o:!paros&&e.id!=='borda'||m.userData.old===o)));
+    ms.forEach(m=>szin.set(m,SZOMSZ[i]));const ol=['r','l'].map(s=>ms.filter(m=>m.userData.old===s)),ket=ol.every(l=>l.length===1);
+    for(const [l,t] of ket?[[ol[0],' (jobb)'],[ol[1],' (bal)']]:[[ms,'']])p.push({nev:nev+t,lat:'',fo:1,c:erint(sajat,l),n:null,sz:SZOMSZ[i],tur:.03})});
+  reszek={ms:new Set(szin.keys()),p,megj:'',ez:null,szin};$('vissza').disabled=false;rajzol();panel();$('szomGomb').scrollIntoView({block:'nearest'});
+  // kis csontnál a hosszú szomszédok helyett a kapcsolat környékét mutatja
+  const b=doboz(sajat),s=b.getSize(new THREE.Vector3()).length(),kis=doboz([...reszek.ms]).getSize(new THREE.Vector3()).length()>s*3.5;p.forEach(q=>b.expandByPoint(q.c));
+  repul([...reszek.ms],e.g==='cs-lab'?[-.6,.45,.8]:/^(sacrum|coccyx)$/.test(e.id)?IR.hatul:e.g==='cs-gerinc'?[-.7,.15,-1]:IR.elol,kis?b.expandByScalar(s*.45):null)}
+function reszKi(){const e=kijel?.e;if(!e||!vanResz(e))return;if(reszek&&!reszek.szin){reszBe();return}
   const o=kijel.old||'r',jo=e.mesh.filter(m=>!m.userData.old||m.userData.old===o);let ms,p,megj='';
   if(e.pont){const v=e.pont.filter(q=>!/\.[lr]$/.test(q[0])||q[0].endsWith('.'+o)),n=new Set(v.map(q=>q[0]));ms=jo.filter(m=>n.has(m.userData.nev));if(ms.length<jo.length)megj='Példacsont: '+ms[0].userData.f+'. A többi hasonló felépítésű.';
     p=v.map(q=>({nev:q[1],lat:q[2],fo:q[3],c:new THREE.Vector3(q[4],q[5],q[6]),n:new THREE.Vector3(q[7],q[8],q[9])}))}
@@ -140,14 +160,14 @@ function reszKi(){const e=kijel?.e;if(!e||!vanResz(e))return;if(reszek){reszek=n
   reszek={ms:new Set(ms),p,megj,ez:null};$('vissza').disabled=false;rajzol();panel();$('jobb').scrollTop=0;
   // induló nézet: ahonnan a legtöbb fontos rész látszik; a láb csontjai felülről
   repul(ms,e.g==='cs-lab'?[0,1,.25]:e.pont&&p.reduce((s,q)=>s+(q.fo?q.n.z:q.n.z*.3),0)<0?IR.hatul:IR.elol)}
-function reszre(q){if(!reszek)return;reszek.ez=q;panel();
+function reszre(q){if(!reszek)return;if(reszek.szin&&reszek.ez===q){reszek.ez=null;panel();repul([...reszek.ms]);return}reszek.ez=q;panel();if(reszek.szin){$('szomGomb').scrollIntoView({block:'nearest'});const r=/cs-(lab|kez)$/.test(kijel.e.g)?.022:.05;repul([...reszek.ms],null,new THREE.Box3().setFromCenterAndSize(q.c,new THREE.Vector3(r,r,r).multiplyScalar(2)))}
   if(q.n){const d=kam.position.clone().sub(O.target).normalize();if(d.dot(q.n)<.45){const i=q.n.clone();i.y=THREE.MathUtils.clamp(i.y,-.75,.85);if(Math.hypot(i.x,i.z)<.15)i.add(new THREE.Vector3(d.x,0,d.z).setLength(.5));repul([...reszek.ms],i.normalize().toArray())}}kell=true}
 const fv=new THREE.Vector3(),fr=new THREE.Raycaster(),NS='http://www.w3.org/2000/svg';let fKi=null;
 function felirat(){const sv=$('vonal'),fl=$('feliratok');if(fKi!==reszek){fKi=reszek;sv.replaceChildren();fl.replaceChildren();
-    if(reszek)for(const q of reszek.p){q.b=h('button',{textContent:q.nev,title:q.lat});q.b.onclick=()=>reszre(q);fl.append(q.b);q.g=document.createElementNS(NS,'g');q.v=document.createElementNS(NS,'line');q.k=document.createElementNS(NS,'circle');q.k.setAttribute('r',4);q.g.append(q.v,q.k);sv.append(q.g);q.w=q.b.offsetWidth;q.mg=q.b.offsetHeight}}
+    if(reszek)for(const q of reszek.p){q.b=h('button',{textContent:q.nev,title:q.lat});q.b.onclick=()=>reszre(q);fl.append(q.b);q.g=document.createElementNS(NS,'g');q.v=document.createElementNS(NS,'line');q.k=document.createElementNS(NS,'circle');q.k.setAttribute('r',q.sz?5:4);if(q.sz){q.k.style.fill=q.sz;q.b.style.borderLeft='5px solid '+q.sz}q.g.append(q.v,q.k);sv.append(q.g);q.w=q.b.offsetWidth;q.mg=q.b.offsetHeight}}
   if(!reszek)return;const W=$('ter').clientWidth,H=$('ter').clientHeight,ms=[...reszek.ms];let x0=1e9,x1=-1e9;
   const b=doboz(ms);for(let i=0;i<8;i++){fv.set(i&1?b.max.x:b.min.x,i&2?b.max.y:b.min.y,i&4?b.max.z:b.min.z).project(kam);const x=(fv.x+1)/2*W;x0=Math.min(x0,x);x1=Math.max(x1,x)}
-  for(const q of reszek.p){fv.copy(q.c).project(kam);q.x=(fv.x+1)/2*W;q.y=(1-fv.y)/2*H;const d=fv.copy(q.c).sub(kam.position),l=d.length();fr.set(kam.position,d.normalize());fr.far=l-.003;
+  for(const q of reszek.p){fv.copy(q.c).project(kam);q.x=(fv.x+1)/2*W;q.y=(1-fv.y)/2*H;const d=fv.copy(q.c).sub(kam.position),l=d.length();fr.set(kam.position,d.normalize());fr.far=l-(q.tur||.003);
     q.hat=fr.intersectObjects(q.m?ms.filter(m=>m!==q.m):ms,false).length>0}
   const s=[...reszek.p].sort((a,c)=>a.x-c.x),fel=Math.ceil(s.length/2),teteje=W<700?56:100,alja=H-62;
   for(const [bal,l] of [[1,s.slice(0,fel)],[0,s.slice(fel)]]){l.sort((a,c)=>a.y-c.y);const r=Math.min((l[0]?.mg||24)+5,(alja-teteje)/Math.max(1,l.length));let y=teteje;for(const q of l){q.fy=Math.max(y,q.y);y=q.fy+r}
@@ -181,5 +201,5 @@ addEventListener('keydown',e=>{if(e.target.matches('input[type=search],select')|
 // ---------- indulás
 try{meret();let kesz=0;const R4=[...new Set(elem.map(e=>e.r))];await Promise.all(R4.map(async r=>{await betolt(r);$('tolt').textContent=`Modell betöltése… ${++kesz}/${R4.length}`}));
   rajzol();O.target.set(0,.88,0);kam.position.set(0,.9,4.2);const t=location.hash.slice(1);$('tolt').hidden=true;if(E[t])valaszt({e:E[t]},true);else if(G[t])valaszt({g:G[t]},true);else repul(latszik(),IR.elol);
-  window.A={reszKi,reszre,repul,get reszek(){return reszek},E,G,valaszt,kapcsol,csakez,atl,rejt,vissza,latszik,mi,kam,O,ures:Object.values(E).filter(e=>e.mesh.length!==e.da.length).map(e=>e.id),kesz:true}}
+  window.A={reszKi,szomKi,reszre,repul,get reszek(){return reszek},E,G,valaszt,kapcsol,csakez,atl,rejt,vissza,latszik,mi,kam,O,ures:Object.values(E).filter(e=>e.mesh.length!==e.da.length).map(e=>e.id),kesz:true}}
 catch(x){$('tolt').textContent='Nem sikerült betölteni a modellt: '+x.message;console.error(x)}

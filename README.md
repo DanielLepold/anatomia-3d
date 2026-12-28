@@ -10,6 +10,7 @@ Forgatható, magyar nyelvű 3D anatómia sporttudományi tanulmányokhoz. Csonto
 - **Kattintásra megmutatja, minek a része**, például: Izmok › A felső végtag izmai › Vállizmok › Rotátorköpeny. Mellette ott az eredés, a tapadás és a működés.
 - **Kapcsolódások**: csak a kijelölt izom és a csontjai látszanak. Piros csontról ered, kék csontra tapad, a lila mindkettő. Csontnál a róla eredő és a rá tapadó izmokat mutatja.
 - **Részei a csonton**: a kijelölt csont megnevezett részei (tövis, vállcsúcs, gumó, könyökdudor…) kivezetett feliratokkal, forgatható módon. Egy részre kattintva a csont odafordul.
+- **Mivel ízesül?**: a „Mutasd” gomb a csontot a szomszédaival együtt mutatja, külön színnel. A felirat az érintkezés helyére mutat, rákattintva odaközelít.
 - **Belső szervek**: légzés, szív és erek, emésztés, kiválasztás, mirigyek, nyirokszervek. Az élettan tananyagában is szereplő szerveknél ott a tankönyv oldalszáma. A listából választott szerv körül minden más átlátszó lesz.
 - **Izomrétegek**: a felületes izmok lehámozhatók.
 - Keresés magyar és latin névre, csak a kötelező izmok, csak az egyik testfél, színezés csoport szerint.

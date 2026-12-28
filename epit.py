@@ -366,6 +366,23 @@ for n in nevek['kas']:
     a=re.sub(r'\.[lr]$','',n).strip()
     if ('kas',n) not in hasznalt and not any(fnmatchcase(a.lower(),p.lower()) for p in KI): mar.setdefault(a,[]).append([n,''])
 for i,(a,d) in enumerate(sorted(mar.items())): elem.append(dict(id=f'x{i}',nev=a,lat='',g='egy-izom',r='kas',da=d,sor=[],alap=0,nincs=1,reteg=2)); hasznalt|={('kas',n) for n,_ in d}
+# „Mivel ízesül?” gomb: csont -> szomszédok. Egy szomszéd: 'elem elem|felirat|darab szűrője|mas'; a mas a másik oldali párja
+SZOM={'clavicula':'sternum;scapula|Lapocka (vállcsúcs)','scapula':'clavicula;humerus','humerus':'scapula;radius;ulna','radius':'humerus;ulna;carpus','ulna':'humerus;radius',
+'carpus':'radius;metacarpus','metacarpus':'carpus;phalanx-kez','phalanx-kez':'metacarpus',
+'nyaki':r'koponya|Koponya (az atlasszal);hati|1. háti csigolya|^1\.','hati':r'nyaki|7. nyaki csigolya|^7\.;agyeki|1. ágyéki csigolya|^1\.;borda','agyeki':r'hati|12. háti csigolya|^12\.;sacrum',
+'sacrum':r'agyeki|5. ágyéki csigolya|^5\.;coxae;coccyx','coccyx':'sacrum','borda':'hati;bordaporc;sternum|Szegycsont (az 1–7. pár, porccal)','sternum':r'clavicula;borda bordaporc|1–7. borda (porccal)|^[1-7]\.',
+'coxae':'sacrum;femur;coxae|A másik medencecsont (symphysis)||mas','femur':'coxae;tibia;patella','patella':'femur','tibia':'femur;fibula;talus','fibula':'tibia;talus',
+'talus':'tibia;fibula;calcaneus;naviculare','calcaneus':'talus;cuboideum','naviculare':'talus;cuneiforme','cuboideum':r'calcaneus;cuneiforme|Külső ékcsont|^Külső;metatarsus|4–5. lábközépcsont|^[45]\.',
+'cuneiforme':r'naviculare;metatarsus|1–3. lábközépcsont|^[1-3]\.;cuboideum|Köbcsont (a külső ékcsonttal)','metatarsus':'cuneiforme;cuboideum;phalanx-lab','phalanx-lab':'metatarsus'}
+ID={x['id']:x for x in elem}
+for k,v in SZOM.items():
+    ID[k]['szom']=[]
+    for s in v.split(';'):
+        a,b,c,m=(s.split('|')+['']*3)[:4]; a=a.split()
+        if c and not any(re.search(c,d[1]) for i in a for d in ID[i]['da']): hiba.append(f'SZOM {k}: nincs ilyen darab: {s}')
+        ID[k]['szom'].append([a,b or ID[a[0]]['nev'],c,int(m=='mas')])
+for x in elem:
+    if any(s[0]=='Mivel ízesül?' for s in x['sor'])!=('szom' in x): hiba.append(f"SZOM: {x['id']} kimaradt, vagy nincs ilyen sora")
 # a csontok megnevezett részei: eszkozok/pontok.py
 for k,v in json.load(open(f'{D}/pontok.json',encoding='utf8')).items(): next(x for x in elem if x['id']==k)['pont']=v
 # ellenőrzés
